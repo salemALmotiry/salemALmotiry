@@ -6,8 +6,6 @@
 
 - 💬 **Hibr (حِبر)**<br>A Chrome extension that translates manga and manhwa inside the speech bubble, following the shape of each bubble
 
-- 🌐 **Bilingual web apps**<br>Full-stack apps in Arabic and English, with React and TypeScript on the front and Spring Boot behind
-
 - 📡 **Wi-Fi sensing**<br>An experiment in detecting people and movement using only a home router
 
 ### 🛠️ Stuff I use

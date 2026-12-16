@@ -1,12 +1,19 @@
-# Hi, I'm Salem 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Hey, I'm Salem. Full-stack developer.">
+</p>
 
-Full-stack developer. I build backend systems for financial data, and AI-powered tools.
+### 👨‍💻 What I'm working on
 
-## What I'm working on
-- **Hibr (حِبر)**: a Chrome extension that translates manga and manhwa inside the speech bubble, following the shape of each bubble. Built with JavaScript, with a Python server.
-- **Financial data systems**: reconciliation pipelines and file processing (CSV, XLSX, ISO 20022), with Java, Spring Boot, Oracle and TypeScript.
-- **Wi-Fi sensing**: an experiment in detecting people and movement using only a home router.
+- 💬 **Hibr (حِبر)**<br>A Chrome extension that translates manga and manhwa inside the speech bubble, following the shape of each bubble
 
-**Tech:** Java · Spring Boot · Oracle · TypeScript · JavaScript · Python · Docker
+- 🏦 **Financial data systems**<br>Reconciliation pipelines and file processing for CSV, XLSX and ISO 20022
 
-_Most of my recent work is in private repositories._
+- 📡 **Wi-Fi sensing**<br>An experiment in detecting people and movement using only a home router
+
+### 🛠️ Stuff I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,python,html,css,docker,git,github&perline=10" alt="Java, Spring, TypeScript, JavaScript, Python, HTML, CSS, Docker, Git and GitHub">
+</p>
+
+<p align="center"><sub>Most of my recent work is in private repositories.</sub></p>

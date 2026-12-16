@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hey, I'm Salem. Full-stack developer.">
+  <img src="assets/header.svg" width="100%" alt="Hey, I'm Sam. Full-stack developer.">
 </p>
 
 ### 👨‍💻 What I'm working on
